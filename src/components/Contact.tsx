@@ -29,7 +29,7 @@ export default function Contact() {
             "I'm currently available for freelance projects and open to full-time opportunities. 
             Let's build something extraordinary."
           </p>
-        </motion.div>
+        </motion.div>-
 
         {/* Contact Links Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
@@ -50,7 +50,7 @@ export default function Contact() {
 
           {/* Download CV Card */}
           <motion.a
-            href="/public/ARNAB_MONDAL_WEB_DEVELOPER.pdf"
+            href="/ARNAB_MONDAL_WEB_DEVELOPER.pdf"
             download
             whileHover={{ y: -5 }}
             className="group p-8 bg-white/5 border border-white/10 rounded-3xl flex flex-col items-center gap-4 transition-all hover:bg-white/10"
