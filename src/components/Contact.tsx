@@ -50,7 +50,7 @@ export default function Contact() {
 
           {/* Download CV Card */}
           <motion.a
-            href="/Resume_Arnab_Mondal.pdf"
+            href="/public/ARNAB_MONDAL_WEB_DEVELOPER.pdf"
             download
             whileHover={{ y: -5 }}
             className="group p-8 bg-white/5 border border-white/10 rounded-3xl flex flex-col items-center gap-4 transition-all hover:bg-white/10"
