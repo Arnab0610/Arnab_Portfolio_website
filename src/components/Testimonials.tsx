@@ -6,7 +6,8 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <section className="relative z-20 bg-[#0a0a0a] py-32 px-4 md:px-12 overflow-hidden" id="about">
+    // Change this line:
+      <section className="relative z-20 bg-[#0a0a0a] py-32 px-4 md:px-12 overflow-x-hidden" id="about">
       {/* Background Ambience */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute top-[-10%] right-[10%] w-150 h-150 bg-blue-600/10 rounded-full blur-[120px]" />
@@ -18,24 +19,24 @@ export default function About() {
           
           {/* Left Column: Image Container with Strict Mobile Height Layout Fixed */}
           {/* Left Column: Image Container with Strict Mobile Height Layout Fixed */}
-<motion.div
-  initial={{ opacity: 0, x: -30 }}
-  whileInView={{ opacity: 1, x: 0 }}
-  transition={{ duration: 0.8 }}
-  className="relative w-full max-w-md h-[340px] sm:h-[450px] md:h-[500px] mx-auto lg:mx-0 group mb-8 lg:mb-0"
->
-  <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-purple-500 rounded-3xl rotate-6 group-hover:rotate-3 transition-transform duration-500 opacity-20" />
-  <div className="relative h-full w-full bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-sm shadow-2xl">
-    <Image 
-      src="/photo.jpeg" 
-      alt="Arnab Mondal" 
-      fill 
-      priority
-      className="object-cover grayscale-0 hover:grayscale transition-all duration-700"
-      /* FIXED: Strict inline focal point alignment matrix shift */
-      style={{ objectPosition: '50% 15%' }} 
-    />
-  </div>
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              className="relative w-full max-w-md h-[340px] sm:h-[450px] md:h-[500px] mx-auto lg:mx-0 group mb-8 lg:mb-0 overflow-x-visible px-4" 
+            >
+            <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-purple-500 rounded-3xl rotate-6 group-hover:rotate-3 transition-transform duration-500 opacity-20" />
+            <div className="relative h-full w-full bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-sm shadow-2xl">
+              <Image 
+                src="/photo.jpeg" 
+                alt="Arnab Mondal" 
+                fill 
+                priority
+                className="object-cover grayscale-0 hover:grayscale transition-all duration-700"
+                /* FIXED: Strict inline focal point alignment matrix shift */
+                style={{ objectPosition: '50% 15%' }} 
+              />
+            </div>
 
             {/* Nomination Badge Responsive Positioning */}
             <motion.div 
