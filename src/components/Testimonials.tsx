@@ -17,22 +17,22 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           
           {/* Left Column: Image Container with Strict Mobile Height Layout Fixed */}
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              className="relative w-full max-w-md h-[380px] sm:h-[450px] md:h-[500px] mx-auto lg:mx-0 group mb-8 lg:mb-0" // Height reset tracking
-            >
-              <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-purple-500 rounded-3xl rotate-6 group-hover:rotate-3 transition-transform duration-500 opacity-20" />
-              <div className="relative h-full w-full bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-sm shadow-2xl">
-                <Image 
-                  src="/photo.jpeg" 
-                  alt="Arnab Mondal" 
-                  fill 
-                  priority
-                  className="object-cover object-top grayscale-0 hover:grayscale transition-all duration-700" // Fixed: Added object-top
-                />
-              </div>
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8 }}
+            className="relative w-full max-w-md h-[380px] sm:h-[450px] md:h-[500px] mx-auto lg:mx-0 group mb-8 lg:mb-0" // Height reset tracking
+          >
+            <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-purple-500 rounded-3xl rotate-6 group-hover:rotate-3 transition-transform duration-500 opacity-20" />
+            <div className="relative h-full w-full bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-sm shadow-2xl">
+              <Image 
+                src="/photo.jpeg" 
+                alt="Arnab Mondal" 
+                fill 
+                priority
+                className="object-cover object-top grayscale-0 hover:grayscale transition-all duration-700" // Fixed: Added object-top
+              />
+            </div>
 
             {/* Nomination Badge Responsive Positioning */}
             <motion.div 
