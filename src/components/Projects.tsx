@@ -6,6 +6,26 @@ import Image from "next/image";
 
 // Project Data with Media & Layout Configuration
 const projects = [
+{
+    id: "REAL ESTATE",
+    title: "REAL ESTATE",
+    category: "Luxury Real Estate Website",
+    description: "Scalable hotel management system with 5+ Node.js services.",
+    longDescription: "Elysian Estates is a high-performance luxury real estate web app built with Vite, Tailwind CSS, and JavaScript. Key features include dynamic property filtering, a fully responsive layout with mobile navigation, an interactive concierge chatbot, and smooth scroll animations. Designed for elegance and speed, it offers a seamless user experience.",
+    techStack: ["Html","Tailwind Css","Js","Css"],
+    repo: "https://github.com/Arnab0610/Elysian-Estates-Luxury-Real-Estate-Website",
+    demo: "https://elysian-estates-luxury-real-estate.vercel.app/",
+    color: "from-black-600/20 to-black-500/20",
+    hoverColor: "group-hover:from-black-600/40 group-hover:to-black-500/40",
+    span: "md:col-span-2 md:row-span-2",
+    mediaType: "image",
+    // Abstract Network/Server for Grid
+    mediaUrl: "/project/project_1.png",
+    // Code/Structure Demo for Modal
+    demoUrl: "/project/project_1.png"
+  },
+
+  
   {
     id: "REAL ESTATE",
     title: "REAL ESTATE",
@@ -24,24 +44,24 @@ const projects = [
     // Code/Structure Demo for Modal
     demoUrl: "/project/project_1.png"
   },
-   {
-     id: "Shoes E-commerce Website",
-     title: "Shoes E-commerce Website",
-     category: "E-Commerce",
-     description: "A vibrant, fully responsive frontend educational website designed for modern primary and kids' schools. Features intuitive multi-page layouts, clean component structures, and custom UI elements optimized for parents and administrators.",
-     longDescription: "Designed and engineered a modern, production-ready website template for a kids' educational institution. The goal was to build an engaging, colorful, yet structurally robust interface that provides seamless navigation for parents seeking information about admissions, curriculum, and school activities. ",
-     techStack: ["wordpress","elementor","responsive design","WooCommerce", "wp-forms"],
-     // repo: "https://github.com/fawazv/nxt-cart",
-     demo: "babykidsschool.42web.io",
-     color: "from-black-600/20 to-black-500/20",
-     hoverColor: "group-hover:from-black-600/40 group-hover:to-black-500/40",
-     span: "md:col-span-1 md:row-span-2",
-     mediaType: "image",
-     // Shopping/Ecommerce Concept
-     mediaUrl: "/project/project_2.png",
-    //Shopping Interaction
-    demoUrl: "/project/project_2.png"
-   },
+   // {
+   //   id: "Shoes E-commerce Website",
+   //   title: "Shoes E-commerce Website",
+   //   category: "E-Commerce",
+   //   description: "A vibrant, fully responsive frontend educational website designed for modern primary and kids' schools. Features intuitive multi-page layouts, clean component structures, and custom UI elements optimized for parents and administrators.",
+   //   longDescription: "Designed and engineered a modern, production-ready website template for a kids' educational institution. The goal was to build an engaging, colorful, yet structurally robust interface that provides seamless navigation for parents seeking information about admissions, curriculum, and school activities. ",
+   //   techStack: ["wordpress","elementor","responsive design","WooCommerce", "wp-forms"],
+   //   // repo: "https://github.com/fawazv/nxt-cart",
+   //   demo: "babykidsschool.42web.io",
+   //   color: "from-black-600/20 to-black-500/20",
+   //   hoverColor: "group-hover:from-black-600/40 group-hover:to-black-500/40",
+   //   span: "md:col-span-1 md:row-span-2",
+   //   mediaType: "image",
+   //   // Shopping/Ecommerce Concept
+   //   mediaUrl: "/project/project_2.png",
+   //  //Shopping Interaction
+   //  demoUrl: "/project/project_2.png"
+   // },
   {
     id: "Bhojon Bilash food Restaurant",
     title: "Bhojon Bilash food Restaurant",
