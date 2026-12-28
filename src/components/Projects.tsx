@@ -7,22 +7,24 @@ import Image from "next/image";
 // Project Data with Media & Layout Configuration
 const projects = [
 {
-    id: "REAL ESTATE",
-    title: "REAL ESTATE",
-    category: "Luxury Real Estate Website",
-    description: "Scalable hotel management system with 5+ Node.js services.",
-    longDescription: "Elysian Estates is a high-performance luxury real estate web app built with Vite, Tailwind CSS, and JavaScript. Key features include dynamic property filtering, a fully responsive layout with mobile navigation, an interactive concierge chatbot, and smooth scroll animations. Designed for elegance and speed, it offers a seamless user experience.",
-    techStack: ["Html","Tailwind Css","Js","Css"],
-    repo: "https://github.com/Arnab0610/Elysian-Estates-Luxury-Real-Estate-Website",
-    demo: "https://elysian-estates-luxury-real-estate.vercel.app/",
-    color: "from-black-600/20 to-black-500/20",
-    hoverColor: "group-hover:from-black-600/40 group-hover:to-black-500/40",
-    span: "md:col-span-2 md:row-span-2",
-    mediaType: "image",
-    // Abstract Network/Server for Grid
-    mediaUrl: "/project/project_1.png",
-    // Code/Structure Demo for Modal
-    demoUrl: "/project/project_1.png"
+    {
+  id: "DIGITAL VOTING PORTAL",
+  title: "DIGITAL VOTING PORTAL",
+  category: "Full-Stack Civic-Tech Web App",
+  description: "Interactive Election Commission of India and Digital EVM portal.",
+  longDescription: "A modern full-stack civic-tech prototype featuring an Election Commission of India and Digital EVM voting interface. Built to simulate secure and user-friendly digital voting workflows, it combines responsive UI design with structured backend architecture for seamless voter interaction.",
+  techStack: ["TypeScript", "Node.js", "Express", "React", "Tailwind CSS"],
+  repo: "https://github.com/Arnab0610/your-repo-name", // আপনার GitHub repo লিংক থাকলে এখানে দিন
+  demo: "https://arnab-eci-web-project-2026.ai.studio",
+  color: "from-blue-600/20 to-indigo-500/20",
+  hoverColor: "group-hover:from-blue-600/40 group-hover:to-indigo-500/40",
+  span: "md:col-span-2 md:row-span-2",
+  mediaType: "image",
+  // প্রজেক্টের স্ক্রিনশট সেভ করে এখানে পাথ দিন
+  mediaUrl: "/project/project_2.png",
+  // মডালের ডেমো ইমেজ বা প্রিভিউ পাথ
+  demoUrl: "/project/project_2.png"
+}
   },
 
   
