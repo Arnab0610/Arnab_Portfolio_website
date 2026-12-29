@@ -19,12 +19,9 @@ const projects = [
   hoverColor: "group-hover:from-blue-600/40 group-hover:to-indigo-500/40",
   span: "md:col-span-2 md:row-span-2",
   mediaType: "image",
-  // প্রজেক্টের স্ক্রিনশট সেভ করে এখানে পাথ দিন
   mediaUrl: "/project/voter.png",
-  // মডালের ডেমো ইমেজ বা প্রিভিউ পাথ
-  demoUrl: "/project/voter.png""
-
-  },
+  demoUrl: "/project/voter.png"
+},
 
   
   {
