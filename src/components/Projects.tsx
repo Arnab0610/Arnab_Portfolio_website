@@ -7,7 +7,6 @@ import Image from "next/image";
 // Project Data with Media & Layout Configuration
 const projects = [
 {
-    {
   id: "DIGITAL VOTING PORTAL",
   title: "DIGITAL VOTING PORTAL",
   category: "Full-Stack Civic-Tech Web App",
@@ -24,7 +23,7 @@ const projects = [
   mediaUrl: "/project/voter.png",
   // মডালের ডেমো ইমেজ বা প্রিভিউ পাথ
   demoUrl: "/project/voter.png""
-}
+
   },
 
   
