@@ -35,7 +35,7 @@ const projects = [
     demo: "https://elysian-estates-luxury-real-estate.vercel.app/",
     color: "from-black-600/20 to-black-500/20",
     hoverColor: "group-hover:from-black-600/40 group-hover:to-black-500/40",
-    span: "md:col-span-2 md:row-span-2",
+    span: "md:col-span-1 md:row-span-1",
     mediaType: "image",
     // Abstract Network/Server for Grid
     mediaUrl: "/project/project_1.png",
