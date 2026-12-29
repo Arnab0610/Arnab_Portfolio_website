@@ -21,9 +21,9 @@ const projects = [
   span: "md:col-span-2 md:row-span-2",
   mediaType: "image",
   // প্রজেক্টের স্ক্রিনশট সেভ করে এখানে পাথ দিন
-  mediaUrl: "/project/project_2.png",
+  mediaUrl: "/project/voter.png",
   // মডালের ডেমো ইমেজ বা প্রিভিউ পাথ
-  demoUrl: "/project/project_2.png"
+  demoUrl: "/project/voter.png""
 }
   },
 
